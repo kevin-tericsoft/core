@@ -1,2 +1,2 @@
 # core
-at the core.
+central config repo.
