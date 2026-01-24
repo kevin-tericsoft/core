@@ -1,0 +1,10 @@
+- [x] pdf cant be opened from sharepoint or after downloading. why?
+- [ ] make the logic app for moving pdf to /failed
+- [ ] set up secrets and env variables for every function app - key vault?
+- [ ] identify all failure points, simulate
+- [ ] are all the db operations done?
+- [ ] renaming the pdf after ai_process
+- [ ] set up DLQ for every service queue and map the failure and how it will be handled (how are messages being put in the DLQ)
+- [ ] why is the logic app retyring after success?
+- [ ] where is the new faxes coming from?
+- [ ] should we use graph api instead of logic apps?
